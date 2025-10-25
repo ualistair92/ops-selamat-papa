@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reten Operasi Selamat Paru-Paru - Google Sites</title>
+    <style>
+        body {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 5px;
+            background-color: transparent;
+            line-height: 1.4;
+            overflow-x: auto;
+            font-size: 14px;
+        }
+        
+        .container {
+            max-width: 100%;
+            width: 100%;
+            margin: 0;
+            background: white;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 15px 10px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0 0 8px 0;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+        
+        .header h2 {
+            margin: 0 0 4px 0;
+            font-size: 12px;
+            font-weight: normal;
+            line-height: 1.2;
+        }
+        
+        .header p {
+            margin: 3px 0;
+            font-size: 11px;
+        }
+        
+        .content {
+            padding: 10px;
+        }
+        
+        .info-box {
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+        
+        .info-box h3 {
+            margin: 0 0 6px 0;
+            color: #0066cc;
+            font-size: 13px;
+        }
+        
+        .info-box ul {
+            margin: 0;
+            padding-left: 16px;
+            font-size: 12px;
+        }
+        
+        .google-sites-notice {
+            background-color: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .google-sites-notice h3 {
+            margin: 0 0 10px 0;
+            color: #856404;
+            font-size: 14px;
+        }
+        
+        .google-sites-notice p {
+            margin: 5px 0;
+            color: #856404;
+            font-size: 12px;
+        }
+        
+        .section {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .section-header {
+            background-color: #007bff;
+            color: white;
+            padding: 8px 12px;
+            font-weight: bold;
+            font-size: 12px;
+            line-height: 1.3;
+        }
+        
+        .section-header.red {
+            background-color: #dc3545;
+        }
+        
+        .section-content {
+            padding: 12px;
+        }
+        
+        .form-group {
+            margin-bottom: 12px;
+        }
+        
+        .pkd-selection {
+            background-color: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(255, 193, 7, 0.2);
+        }
+        
+        .pkd-selection label {
+            color: #856404;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .pkd-selection select {
+            border: 2px solid #ffc107;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 12px;
+            background-color: white;
+        }
+        
+        .pkd-selection select:focus {
+            border-color: #e0a800;
+            box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.25);
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-weight: bold;
+            color: #333;
+            font-size: 12px;
+        }
+        
+        select, input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        
+        select:focus, input:focus {
+            outline: none;
+            border-color: #007bff;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 11px;
+            min-width: 500px;
+        }
+        
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .data-table th,
+        .data-table td {
+            border: 1px solid #ddd;
+            padding: 6px 4px;
+            text-align: left;
+            white-space: nowrap;
+        }
+        
+        .data-table th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            font-size: 10px;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .summary-box {
+            color: white;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            margin: 10px 0;
+        }
+        
+        .summary-box.blue {
+            background-color: #007bff;
+        }
+        
+        .summary-box.red {
+            background-color: #dc3545;
+        }
+        
+        .summary-box h3 {
+            margin: 0 0 6px 0;
+            font-size: 14px;
+            line-height: 1.2;
+        }
+        
+        .summary-box .amount {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto 0;
+            width: 100%;
+            max-width: 300px;
+            box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .submit-btn:hover {
+            background: linear-gradient(45deg, #218838, #1ea080);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(40, 167, 69, 0.4);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+        }
+        
+        .refresh-btn {
+            background: linear-gradient(45deg, #17a2b8, #138496);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(23, 162, 184, 0.3);
+            margin: 10px auto;
+        }
+        
+        .refresh-btn:hover {
+            background: linear-gradient(45deg, #138496, #117a8b);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(23, 162, 184, 0.4);
+        }
+        
+        .success-msg {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 8px;
+            border-radius: 4px;
+            margin-top: 10px;
+            display: none;
+            font-size: 12px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                margin: 2px;
+                border-radius: 4px;
+            }
+            
+            .content {
+                padding: 8px;
+            }
+            
+            .data-table {
+                font-size: 10px;
+            }
+            
+            .data-table th,
+            .data-table td {
+                padding: 4px 2px;
+            }
+            
+            .summary-box {
+                padding: 8px;
+            }
+            
+            .summary-box h3 {
+                font-size: 12px;
+            }
+            
+            .summary-box .amount {
+                font-size: 14px;
+            }
+            
+            .header {
+                padding: 10px 8px;
+            }
+            
+            .header h1 {
+                font-size: 14px;
+            }
+            
+            .header h2 {
+                font-size: 11px;
+            }
+            
+            .header p {
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>OPERASI SELAMAT PARU-PARU</h1>
+            <div style="font-size: 24px; font-weight: bold; color: #ffd700; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); margin: 10px 0; letter-spacing: 2px;">(OPS SELAMAT PaPa)</div>
+            <h2>PERINGKAT JABATAN KESIHATAN NEGERI SELANGOR</h2>
+            <h2>PEJABAT KESIHATAN DAERAH SEPANG</h2>
+            <p>SIRI 4/2025</p>
+            <p style="font-size: 18px; font-weight: bold; margin-top: 15px;">RETEN OPERASI (KESELURUHAN)</p>
+        </div>
+        
+        <div class="content">
+
+            
+            <div class="info-box">
+                <h3>Arahan Pengisian</h3>
+                <ul>
+                    <li>Hanya seorang penyelia sahaja perlu mengisi reten ini</li>
+                    <li>Perlu diisi serta merta oleh penyelia selepas tamat operasi lapangan</li>
+                    <li>Klik "Muat Semula Data" untuk melihat data terkini dari Google Sheets</li>
+                </ul>
+            </div>
+            
+
+            
+            <button id="refreshDataBtn" class="refresh-btn">
+                🔄 Muat Semula Data dari Google Sheets
+            </button>
+            
+            <form id="operationForm">
+                <div class="pkd-selection">
+                    <label for="pkd">PKD / PTJ:</label>
+                    <select id="pkd" name="pkd" required>
+                        <option value="">Pilih PKD / PTJ</option>
+                        <option value="PKD GOMBAK">PKD GOMBAK</option>
+                        <option value="PKD PETALING">PKD PETALING</option>
+                        <option value="PKD KLANG">PKD KLANG</option>
+                        <option value="PKD HULU LANGAT">PKD HULU LANGAT</option>
+                        <option value="PKD SEPANG">PKD SEPANG</option>
+                        <option value="PKD KUALA LANGAT">PKD KUALA LANGAT</option>
+                        <option value="PKD KUALA SELANGOR">PKD KUALA SELANGOR</option>
+                        <option value="PKD SABAK BERNAM">PKD SABAK BERNAM</option>
+                        <option value="PK KLIA">PK KLIA</option>
+                        <option value="PK PELABUHAN KLANG">PK PELABUHAN KLANG</option>
+                        <option value="PKD HULU SELANGOR">PKD HULU SELANGOR</option>
+                        <option value="JKNS">JKNS</option>
+                    </select>
+                </div>
+                
+                <div class="section">
+                    <div class="section-header">
+                        BAHAGIAN 1: AKTA KAWALAN PRODUK MEROKOK DEMI KESIHATAN AWAM 2024 (AKTA 852)
+                    </div>
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label for="premis852">Bil. Premis Diperiksa:</label>
+                            <input type="number" id="premis852" name="premis852" min="0" placeholder="Masukkan bilangan" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="notis47">Bil. Notis Seksyen 47 Dikeluarkan:</label>
+                            <input type="number" id="notis47" name="notis47" min="0" placeholder="Masukkan bilangan" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="nilai47">Anggaran Nilai Notis Seksyen 47 (RM):</label>
+                            <input type="number" id="nilai47" name="nilai47" min="0" step="0.01" placeholder="0.00" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-header red">
+                        BAHAGIAN 2: AKTA MAKANAN 1983 (AKTA 281)
+                    </div>
+                    <div class="section-content">
+                        <div class="form-group">
+                            <label for="premis281">Bil. Premis Diperiksa:</label>
+                            <input type="number" id="premis281" name="premis281" min="0" placeholder="Masukkan bilangan" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="penutupan">Bil. Premis Diarahkan Penutupan:</label>
+                            <input type="number" id="penutupan" name="penutupan" min="0" placeholder="Masukkan bilangan" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="notis32b">Bil. Notis Seksyen 32B Dikeluarkan:</label>
+                            <input type="number" id="notis32b" name="notis32b" min="0" placeholder="Masukkan bilangan" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="nilai32b">Anggaran Nilai Kompaun Notis (RM):</label>
+                            <input type="number" id="nilai32b" name="nilai32b" min="0" step="0.01" placeholder="0.00" required>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn">📤 Hantar Reten</button>
+                <div class="success-msg" id="successMsg">
+                    ✅ Reten berjaya dihantar dan data telah disimpan!
+                </div>
+            </form>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px;">
+                <div class="summary-box blue">
+                    <h3>Bilangan Notis Seksyen 47 Terkini:</h3>
+                    <p class="amount" id="total47">0</p>
+                </div>
+                
+                <div class="summary-box red">
+                    <h3>Bilangan Notis Seksyen 32B Terkini:</h3>
+                    <p class="amount" id="total32b">0</p>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 25px; color: #333; font-size: 14px;">Ringkasan Data Mengikut PKD/PTJ</h3>
+            
+            <div class="table-wrapper">
+                <table class="data-table" id="dataTable">
+                <thead>
+                    <tr>
+                        <th>PKD / PTJ</th>
+                        <th>Premis Diperiksa (AKTA 852)</th>
+                        <th>Premis Diperiksa (AKTA 281)</th>
+                        <th>Penutupan Premis (AKTA 281)</th>
+                        <th>Notis S47</th>
+                        <th>Notis S32B</th>
+                        <th>Nilai S47 (RM)</th>
+                        <th>Nilai S32B (RM)</th>
+                    </tr>
+                </thead>
+                <tbody id="dataTableBody">
+                </tbody>
+            </table>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; gap: 10px; flex-wrap: wrap;">
+                <button id="resetDataBtn" style="
+                    background: linear-gradient(45deg, #dc3545, #c82333);
+                    color: white;
+                    padding: 12px 20px;
+                    border: none;
+                    border-radius: 6px;
+                    font-size: 14px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    transition: all 0.3s ease;
+                    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3);
+                " onmouseover="this.style.background='linear-gradient(45deg, #c82333, #a71e2a)'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 4px 8px rgba(220, 53, 69, 0.4)'" onmouseout="this.style.background='linear-gradient(45deg, #dc3545, #c82333)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 4px rgba(220, 53, 69, 0.3)'">
+                    🗑️ Reset Semua Data
+                </button>
+                
+                <button id="exportCsvBtn" style="
+                    background: linear-gradient(45deg, #28a745, #20c997);
+                    color: white;
+                    padding: 12px 20px;
+                    border: none;
+                    border-radius: 6px;
+                    font-size: 14px;
+                    font-weight: bold;
+                    cursor: pointer;
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    transition: all 0.3s ease;
+                    box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+                " onmouseover="this.style.background='linear-gradient(45deg, #218838, #1ea080)'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 4px 8px rgba(40, 167, 69, 0.4)'" onmouseout="this.style.background='linear-gradient(45deg, #28a745, #20c997)'; this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 4px rgba(40, 167, 69, 0.3)'">
+                    📊 Export ke CSV
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Google Sites compatible - No localStorage, data from Google Sheets only
+        let operationData = {
+            'PKD GOMBAK': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD PETALING': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD KLANG': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD HULU LANGAT': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD SEPANG': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD KUALA LANGAT': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD KUALA SELANGOR': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD SABAK BERNAM': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PK KLIA': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PK PELABUHAN KLANG': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'PKD HULU SELANGOR': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 },
+            'JKNS': { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 }
+        };
+
+        // Google Apps Script URLs - URL telah dikemaskini
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxkDiFAkJJHN-nltfP_AHKULZgjCz-9uKkCqb3bZ4PekQyaqO_it8bdJWo7loH3XeAY/exec';
+
+        // Load data from Google Sheets
+        function loadDataFromGoogleSheets() {
+            const refreshBtn = document.getElementById('refreshDataBtn');
+            const originalText = refreshBtn.innerHTML;
+            refreshBtn.innerHTML = '⏳ Memuat data...';
+            refreshBtn.disabled = true;
+
+            // Reset data first
+            Object.keys(operationData).forEach(pkd => {
+                operationData[pkd] = { premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0 };
+            });
+
+            fetch(GOOGLE_SCRIPT_URL + '?action=read')
+                .then(response => response.json())
+                .then(data => {
+                    refreshBtn.innerHTML = originalText;
+                    refreshBtn.disabled = false;
+                    
+                    if (data && data.success && data.data) {
+                        // Process the data from Google Sheets
+                        data.data.forEach(row => {
+                            const pkd = row.pkd;
+                            if (operationData[pkd]) {
+                                operationData[pkd].premis852 += parseInt(row.premis852) || 0;
+                                operationData[pkd].premis281 += parseInt(row.premis281) || 0;
+                                operationData[pkd].notis47 += parseInt(row.notis47) || 0;
+                                operationData[pkd].penutupan += parseInt(row.penutupan) || 0;
+                                operationData[pkd].notis32b += parseInt(row.notis32b) || 0;
+                                operationData[pkd].nilai47 += parseFloat(row.nilai47) || 0;
+                                operationData[pkd].nilai32b += parseFloat(row.nilai32b) || 0;
+                            }
+                        });
+                        updateDisplay();
+                        
+                        // Show success message
+                        const successMsg = document.createElement('div');
+                        successMsg.style.cssText = 'background-color: #d4edda; color: #155724; padding: 8px; border-radius: 4px; margin: 10px 0; text-align: center; border: 1px solid #c3e6cb;';
+                        successMsg.textContent = `✅ Data berjaya dimuat! Jumlah rekod: ${data.data.length}`;
+                        refreshBtn.parentNode.insertBefore(successMsg, refreshBtn.nextSibling);
+                        setTimeout(() => successMsg.remove(), 3000);
+                    } else {
+                        updateDisplay();
+                        const infoMsg = document.createElement('div');
+                        infoMsg.style.cssText = 'background-color: #e7f3ff; color: #0066cc; padding: 8px; border-radius: 4px; margin: 10px 0; text-align: center; border: 1px solid #b3d9ff;';
+                        infoMsg.textContent = '📊 Tiada data dalam Google Sheets atau data kosong.';
+                        refreshBtn.parentNode.insertBefore(infoMsg, refreshBtn.nextSibling);
+                        setTimeout(() => infoMsg.remove(), 3000);
+                    }
+                })
+                .catch(error => {
+                    refreshBtn.innerHTML = originalText;
+                    refreshBtn.disabled = false;
+                    console.error('Error loading data:', error);
+                    updateDisplay();
+                    
+                    const errorMsg = document.createElement('div');
+                    errorMsg.style.cssText = 'background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin: 10px 0; text-align: center; border: 1px solid #f5c6cb;';
+                    errorMsg.textContent = '❌ Gagal memuat data dari Google Sheets. Sila cuba lagi.';
+                    refreshBtn.parentNode.insertBefore(errorMsg, refreshBtn.nextSibling);
+                    setTimeout(() => errorMsg.remove(), 5000);
+                });
+        }
+
+        // Update table and totals
+        function updateDisplay() {
+            const tableBody = document.getElementById('dataTableBody');
+            tableBody.innerHTML = '';
+            
+            let total47 = 0;
+            let total32b = 0;
+            let totalNotis47 = 0;
+            let totalNotis32b = 0;
+            let totalPenutupan = 0;
+            let totalPremis852 = 0;
+            let totalPremis281 = 0;
+            
+            Object.keys(operationData).forEach(pkd => {
+                const data = operationData[pkd];
+                total47 += data.nilai47;
+                total32b += data.nilai32b;
+                totalNotis47 += data.notis47;
+                totalNotis32b += data.notis32b;
+                totalPenutupan += data.penutupan;
+                totalPremis852 += data.premis852;
+                totalPremis281 += data.premis281;
+                
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${pkd}</td>
+                    <td>${data.premis852}</td>
+                    <td>${data.premis281}</td>
+                    <td>${data.penutupan}</td>
+                    <td>${data.notis47}</td>
+                    <td>${data.notis32b}</td>
+                    <td>RM ${data.nilai47.toFixed(2)}</td>
+                    <td>RM ${data.nilai32b.toFixed(2)}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+            
+            // Add total row
+            const totalRow = document.createElement('tr');
+            totalRow.style.backgroundColor = '#f8f9fa';
+            totalRow.style.fontWeight = 'bold';
+            totalRow.style.borderTop = '2px solid #333';
+            totalRow.innerHTML = `
+                <td style="font-weight: bold;">JUMLAH KESELURUHAN</td>
+                <td style="font-weight: bold;">${totalPremis852}</td>
+                <td style="font-weight: bold;">${totalPremis281}</td>
+                <td style="font-weight: bold;">${totalPenutupan}</td>
+                <td style="font-weight: bold;">${totalNotis47}</td>
+                <td style="font-weight: bold;">${totalNotis32b}</td>
+                <td style="font-weight: bold;">RM ${total47.toFixed(2)}</td>
+                <td style="font-weight: bold;">RM ${total32b.toFixed(2)}</td>
+            `;
+            tableBody.appendChild(totalRow);
+            
+            document.getElementById('total47').textContent = totalNotis47;
+            document.getElementById('total32b').textContent = totalNotis32b;
+        }
+
+        // Refresh data button
+        document.getElementById('refreshDataBtn').addEventListener('click', function() {
+            loadDataFromGoogleSheets();
+        });
+
+        // Form submission
+        document.getElementById('operationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const pkd = document.getElementById('pkd').value;
+            const premis852 = parseInt(document.getElementById('premis852').value) || 0;
+            const premis281 = parseInt(document.getElementById('premis281').value) || 0;
+            const notis47 = parseInt(document.getElementById('notis47').value) || 0;
+            const penutupan = parseInt(document.getElementById('penutupan').value) || 0;
+            const notis32b = parseInt(document.getElementById('notis32b').value) || 0;
+            const nilai47 = parseFloat(document.getElementById('nilai47').value) || 0;
+            const nilai32b = parseFloat(document.getElementById('nilai32b').value) || 0;
+
+            if (!pkd) {
+                const errorMsg = document.createElement('div');
+                errorMsg.style.cssText = 'background-color: #f8d7da; color: #721c24; padding: 10px; border-radius: 5px; margin-top: 10px; border: 1px solid #f5c6cb;';
+                errorMsg.textContent = '⚠️ Sila pilih PKD / PTJ terlebih dahulu';
+                document.getElementById('operationForm').appendChild(errorMsg);
+                setTimeout(() => errorMsg.remove(), 3000);
+                return;
+            }
+
+            // Show confirmation dialog
+            showConfirmationDialog(pkd, premis852, premis281, notis47, penutupan, notis32b, nilai47, nilai32b);
+        });
+
+        // Confirmation dialog function
+        function showConfirmationDialog(pkd, premis852, premis281, notis47, penutupan, notis32b, nilai47, nilai32b) {
+            // Create overlay
+            const overlay = document.createElement('div');
+            overlay.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.5);
+                z-index: 1000;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            `;
+
+            // Create modal
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                background: white;
+                padding: 25px;
+                border-radius: 10px;
+                max-width: 500px;
+                width: 90%;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                text-align: center;
+            `;
+
+            modal.innerHTML = `
+                <h3 style="color: #dc3545; margin-bottom: 20px; font-size: 18px;">
+                    ⚠️ PENGESAHAN SEBELUM HANTAR RETEN
+                </h3>
+                <div style="background-color: #fff3cd; border: 1px solid #ffc107; padding: 15px; border-radius: 5px; margin-bottom: 20px; text-align: left;">
+                    <p style="margin: 0 0 10px 0; font-weight: bold; color: #856404;">Sila semak semula data yang akan dihantar:</p>
+                    <ul style="margin: 10px 0; padding-left: 20px; color: #856404;">
+                        <li><strong>PKD/PTJ:</strong> ${pkd}</li>
+                        <li><strong>Premis Diperiksa (AKTA 852):</strong> ${premis852}</li>
+                        <li><strong>Premis Diperiksa (AKTA 281):</strong> ${premis281}</li>
+                        <li><strong>Notis Seksyen 47:</strong> ${notis47}</li>
+                        <li><strong>Notis Seksyen 32B:</strong> ${notis32b}</li>
+                        <li><strong>Penutupan Premis:</strong> ${penutupan}</li>
+                        <li><strong>Nilai S47:</strong> RM ${nilai47.toFixed(2)}</li>
+                        <li><strong>Nilai S32B:</strong> RM ${nilai32b.toFixed(2)}</li>
+                    </ul>
+                </div>
+                <p style="margin-bottom: 25px; color: #333; font-size: 14px;">
+                    <strong>Adakah anda pasti kesemua data yang diisikan adalah betul dan tepat?</strong><br>
+                    <small style="color: #666;">Data akan disimpan ke Google Sheets.</small>
+                </p>
+                <div style="display: flex; gap: 10px; justify-content: center;">
+                    <button id="confirmYes" style="
+                        background: linear-gradient(45deg, #28a745, #20c997);
+                        color: white;
+                        padding: 12px 25px;
+                        border: none;
+                        border-radius: 5px;
+                        font-size: 16px;
+                        font-weight: bold;
+                        cursor: pointer;
+                        transition: all 0.3s ease;
+                    ">✅ Ya, Hantar Reten</button>
+                    <button id="confirmNo" style="
+                        background: linear-gradient(45deg, #dc3545, #c82333);
+                        color: white;
+                        padding: 12px 25px;
+                        border: none;
+                        border-radius: 5px;
+                        font-size: 16px;
+                        font-weight: bold;
+                        cursor: pointer;
+                        transition: all 0.3s ease;
+                    ">❌ Batal</button>
+                </div>
+            `;
+
+            overlay.appendChild(modal);
+            document.body.appendChild(overlay);
+
+            // Add event listeners
+            document.getElementById('confirmYes').addEventListener('click', function() {
+                document.body.removeChild(overlay);
+                submitForm(pkd, premis852, premis281, notis47, penutupan, notis32b, nilai47, nilai32b);
+            });
+
+            document.getElementById('confirmNo').addEventListener('click', function() {
+                document.body.removeChild(overlay);
+            });
+
+            // Close on overlay click
+            overlay.addEventListener('click', function(e) {
+                if (e.target === overlay) {
+                    document.body.removeChild(overlay);
+                }
+            });
+        }
+
+        // Submit form function
+        function submitForm(pkd, premis852, premis281, notis47, penutupan, notis32b, nilai47, nilai32b) {
+            // Show loading message
+            const loadingMsg = document.createElement('div');
+            loadingMsg.style.cssText = 'background-color: #cce5ff; color: #004085; padding: 10px; border-radius: 5px; margin-top: 10px; border: 1px solid #99ccff; text-align: center;';
+            loadingMsg.textContent = '⏳ Sedang menghantar data ke Google Sheets...';
+            document.getElementById('operationForm').appendChild(loadingMsg);
+
+            // Prepare data for Google Sheets
+            const currentDate = new Date();
+            const timestamp = currentDate.toLocaleString('ms-MY');
+            
+            const formData = new FormData();
+            formData.append('timestamp', timestamp);
+            formData.append('pkd', pkd);
+            formData.append('premis852', premis852);
+            formData.append('notis47', notis47);
+            formData.append('nilai47', nilai47);
+            formData.append('premis281', premis281);
+            formData.append('penutupan', penutupan);
+            formData.append('notis32b', notis32b);
+            formData.append('nilai32b', nilai32b);
+
+            // Send data to Google Sheets
+            fetch(GOOGLE_SCRIPT_URL, {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.text())
+            .then(result => {
+                loadingMsg.remove();
+                
+                if (result === 'success') {
+                    // Show success message
+                    const successMsg = document.getElementById('successMsg');
+                    successMsg.textContent = '✅ Reten berjaya dihantar ke Google Sheets! Klik "Muat Semula Data" untuk melihat data terkini.';
+                    successMsg.style.display = 'block';
+                    
+                    setTimeout(() => {
+                        successMsg.style.display = 'none';
+                    }, 8000);
+
+                    // Reset form
+                    document.getElementById('operationForm').reset();
+                    
+                    // Auto refresh data after 2 seconds
+                    setTimeout(() => {
+                        loadDataFromGoogleSheets();
+                    }, 2000);
+                } else {
+                    throw new Error('Failed to save to Google Sheets');
+                }
+            })
+            .catch(error => {
+                loadingMsg.remove();
+                console.error('Error:', error);
+
+                // Show error message
+                const errorMsg = document.createElement('div');
+                errorMsg.style.cssText = 'background-color: #f8d7da; color: #721c24; padding: 10px; border-radius: 5px; margin-top: 10px; border: 1px solid #f5c6cb; text-align: center;';
+                errorMsg.innerHTML = '❌ Gagal menghantar ke Google Sheets.<br><small>Sila semak sambungan internet dan cuba lagi.</small>';
+                document.getElementById('operationForm').appendChild(errorMsg);
+                
+                setTimeout(() => errorMsg.remove(), 8000);
+            });
+        }
+
+        // Reset Data functionality
+        document.getElementById('resetDataBtn').addEventListener('click', function() {
+            showResetPasswordDialog();
+        });
+
+        function showResetPasswordDialog() {
+            // Create overlay
+            const overlay = document.createElement('div');
+            overlay.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0, 0, 0, 0.5);
+                z-index: 1000;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            `;
+
+            // Create modal
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                background: white;
+                padding: 25px;
+                border-radius: 10px;
+                max-width: 400px;
+                width: 90%;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                text-align: center;
+            `;
+
+            modal.innerHTML = `
+                <h3 style="color: #dc3545; margin-bottom: 20px; font-size: 18px;">
+                    🔒 RESET SEMUA DATA
+                </h3>
+                <div style="background-color: #f8d7da; border: 1px solid #f5c6cb; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+                    <p style="margin: 0; color: #721c24; font-weight: bold;">⚠️ AMARAN!</p>
+                    <p style="margin: 5px 0 0 0; color: #721c24; font-size: 14px;">Tindakan ini akan memadam SEMUA data dalam Google Sheets dan tidak boleh dikembalikan.</p>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="resetPassword" style="display: block; margin-bottom: 8px; font-weight: bold; color: #333;">Masukkan Kata Laluan:</label>
+                    <input type="password" id="resetPassword" placeholder="Kata laluan diperlukan" style="
+                        width: 100%;
+                        padding: 12px;
+                        border: 2px solid #ddd;
+                        border-radius: 5px;
+                        font-size: 16px;
+                        box-sizing: border-box;
+                        text-align: center;
+                    ">
+                </div>
+                <div style="display: flex; gap: 10px; justify-content: center;">
+                    <button id="confirmReset" style="
+                        background: linear-gradient(45deg, #dc3545, #c82333);
+                        color: white;
+                        padding: 12px 25px;
+                        border: none;
+                        border-radius: 5px;
+                        font-size: 16px;
+                        font-weight: bold;
+                        cursor: pointer;
+                        transition: all 0.3s ease;
+                    ">🗑️ Reset Data</button>
+                    <button id="cancelReset" style="
+                        background: linear-gradient(45deg, #6c757d, #5a6268);
+                        color: white;
+                        padding: 12px 25px;
+                        border: none;
+                        border-radius: 5px;
+                        font-size: 16px;
+                        font-weight: bold;
+                        cursor: pointer;
+                        transition: all 0.3s ease;
+                    ">❌ Batal</button>
+                </div>
+            `;
+
+            overlay.appendChild(modal);
+            document.body.appendChild(overlay);
+
+            // Focus on password input
+            setTimeout(() => {
+                document.getElementById('resetPassword').focus();
+            }, 100);
+
+            // Add event listeners
+            document.getElementById('confirmReset').addEventListener('click', function() {
+                const password = document.getElementById('resetPassword').value;
+                if (password === 'pkdsepang') {
+                    document.body.removeChild(overlay);
+                    resetAllDataInGoogleSheets();
+                } else {
+                    // Show error message
+                    const errorMsg = document.createElement('div');
+                    errorMsg.style.cssText = 'background-color: #f8d7da; color: #721c24; padding: 8px; border-radius: 4px; margin-top: 10px; border: 1px solid #f5c6cb; text-align: center;';
+                    errorMsg.textContent = '❌ Kata laluan salah!';
+                    modal.appendChild(errorMsg);
+                    
+                    // Clear password field
+                    document.getElementById('resetPassword').value = '';
+                    document.getElementById('resetPassword').focus();
+                    
+                    setTimeout(() => errorMsg.remove(), 3000);
+                }
+            });
+
+            document.getElementById('cancelReset').addEventListener('click', function() {
+                document.body.removeChild(overlay);
+            });
+
+            // Allow Enter key to submit
+            document.getElementById('resetPassword').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    document.getElementById('confirmReset').click();
+                }
+            });
+
+            // Close on overlay click
+            overlay.addEventListener('click', function(e) {
+                if (e.target === overlay) {
+                    document.body.removeChild(overlay);
+                }
+            });
+        }
+
+        function resetAllDataInGoogleSheets() {
+            const loadingMsg = document.createElement('div');
+            loadingMsg.style.cssText = 'background-color: #fff3cd; color: #856404; padding: 12px; border-radius: 5px; margin-top: 15px; text-align: center; border: 1px solid #ffc107; font-weight: bold;';
+            loadingMsg.textContent = '⏳ Sedang memadam semua data dari Google Sheets...';
+            document.querySelector('.content').appendChild(loadingMsg);
+
+            fetch(GOOGLE_SCRIPT_URL + '?action=reset', {
+                method: 'POST'
+            })
+            .then(response => response.text())
+            .then(result => {
+                loadingMsg.remove();
+                
+                if (result === 'success') {
+                    // Reset local data
+                    Object.keys(operationData).forEach(pkd => {
+                        operationData[pkd] = {
+                            premis852: 0, premis281: 0, notis47: 0, penutupan: 0, notis32b: 0, nilai47: 0, nilai32b: 0
+                        };
+                    });
+                    
+                    updateDisplay();
+
+                    // Show success message
+                    const successMsg = document.createElement('div');
+                    successMsg.style.cssText = 'background-color: #d4edda; color: #155724; padding: 12px; border-radius: 5px; margin-top: 15px; text-align: center; border: 1px solid #c3e6cb; font-weight: bold;';
+                    successMsg.textContent = '✅ Semua data telah berjaya dipadam dari Google Sheets!';
+                    document.querySelector('.content').appendChild(successMsg);
+                    
+                    setTimeout(() => successMsg.remove(), 5000);
+                } else {
+                    throw new Error('Reset failed');
+                }
+            })
+            .catch(error => {
+                loadingMsg.remove();
+                console.error('Error resetting data:', error);
+                
+                const errorMsg = document.createElement('div');
+                errorMsg.style.cssText = 'background-color: #f8d7da; color: #721c24; padding: 12px; border-radius: 5px; margin-top: 15px; text-align: center; border: 1px solid #f5c6cb; font-weight: bold;';
+                errorMsg.textContent = '❌ Gagal memadam data dari Google Sheets. Sila cuba lagi.';
+                document.querySelector('.content').appendChild(errorMsg);
+                
+                setTimeout(() => errorMsg.remove(), 5000);
+            });
+        }
+
+        // CSV Export functionality
+        document.getElementById('exportCsvBtn').addEventListener('click', function() {
+            exportToCSV();
+        });
+
+        function exportToCSV() {
+            // Show loading state
+            const btn = document.getElementById('exportCsvBtn');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '⏳ Menjana CSV...';
+            btn.disabled = true;
+
+            // Calculate totals
+            let totalPremis852 = 0, totalPremis281 = 0, totalNotis47 = 0;
+            let totalNotis32b = 0, totalPenutupan = 0, totalNilai47 = 0, totalNilai32b = 0;
+            
+            Object.keys(operationData).forEach(pkd => {
+                const data = operationData[pkd];
+                totalPremis852 += data.premis852;
+                totalPremis281 += data.premis281;
+                totalNotis47 += data.notis47;
+                totalNotis32b += data.notis32b;
+                totalPenutupan += data.penutupan;
+                totalNilai47 += data.nilai47;
+                totalNilai32b += data.nilai32b;
+            });
+
+            // Create CSV content
+            let csvContent = 'PKD/PTJ,Premis Diperiksa (AKTA 852),Premis Diperiksa (AKTA 281),Penutupan Premis (AKTA 281),Notis S47,Notis S32B,Nilai S47 (RM),Nilai S32B (RM)\n';
+            
+            // Add data rows
+            Object.keys(operationData).forEach(pkd => {
+                const data = operationData[pkd];
+                csvContent += `"${pkd}",${data.premis852},${data.premis281},${data.penutupan},${data.notis47},${data.notis32b},${data.nilai47.toFixed(2)},${data.nilai32b.toFixed(2)}\n`;
+            });
+
+            // Add total row
+            csvContent += `"JUMLAH KESELURUHAN",${totalPremis852},${totalPremis281},${totalPenutupan},${totalNotis47},${totalNotis32b},${totalNilai47.toFixed(2)},${totalNilai32b.toFixed(2)}\n`;
+
+            // Create and download file
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            const currentDate = new Date().toLocaleDateString('ms-MY').replace(/\//g, '-');
+            a.download = `Ringkasan_OPS_SELAMAT_PaPa_${currentDate}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+
+            // Reset button
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+                // Show success message
+                const successMsg = document.createElement('div');
+                successMsg.style.cssText = 'background-color: #d4edda; color: #155724; padding: 8px; border-radius: 4px; margin-top: 10px; text-align: center; border: 1px solid #c3e6cb;';
+                successMsg.textContent = '✅ Fail CSV telah berjaya dimuat turun!';
+                btn.parentNode.appendChild(successMsg);
+                
+                setTimeout(() => successMsg.remove(), 3000);
+            }, 1000);
+        }
+
+        // Initialize display
+        updateDisplay();
+
+        /*
+        GOOGLE APPS SCRIPT CODE YANG DIKEMASKINI - Copy this to your Google Apps Script project:
+        
+        function doPost(e) {
+            try {
+                // Handle different actions
+                if (e.parameter.action === 'reset') {
+                    return resetAllData();
+                }
+                
+                // Default: Add new data
+                var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+                
+                // Set up headers if this is the first time
+                if (sheet.getLastRow() === 0) {
+                    sheet.getRange(1, 1, 1, 9).setValues([[
+                        'Timestamp', 'PKD/PTJ', 'Premis Diperiksa (AKTA 852)', 
+                        'Notis Seksyen 47', 'Nilai S47 (RM)', 'Premis Diperiksa (AKTA 281)', 
+                        'Penutupan Premis', 'Notis Seksyen 32B', 'Nilai S32B (RM)'
+                    ]]);
+                    
+                    // Format headers
+                    var headerRange = sheet.getRange(1, 1, 1, 9);
+                    headerRange.setBackground('#4285f4');
+                    headerRange.setFontColor('white');
+                    headerRange.setFontWeight('bold');
+                }
+                
+                // Get form data
+                var timestamp = e.parameter.timestamp;
+                var pkd = e.parameter.pkd;
+                var premis852 = e.parameter.premis852;
+                var notis47 = e.parameter.notis47;
+                var nilai47 = e.parameter.nilai47;
+                var premis281 = e.parameter.premis281;
+                var penutupan = e.parameter.penutupan;
+                var notis32b = e.parameter.notis32b;
+                var nilai32b = e.parameter.nilai32b;
+                
+                // Add new row
+                sheet.appendRow([
+                    timestamp, pkd, premis852, notis47, nilai47, 
+                    premis281, penutupan, notis32b, nilai32b
+                ]);
+                
+                return ContentService.createTextOutput('success');
+                
+            } catch (error) {
+                Logger.log('Error: ' + error.toString());
+                return ContentService.createTextOutput('error: ' + error.toString());
+            }
+        }
+        
+        function doGet(e) {
+            try {
+                if (e.parameter.action === 'read') {
+                    return readAllData();
+                }
+                
+                return ContentService.createTextOutput('Invalid action');
+                
+            } catch (error) {
+                Logger.log('Error: ' + error.toString());
+                return ContentService.createTextOutput('error: ' + error.toString());
+            }
+        }
+        
+        function readAllData() {
+            try {
+                var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+                var lastRow = sheet.getLastRow();
+                
+                if (lastRow <= 1) {
+                    return ContentService
+                        .createTextOutput(JSON.stringify({success: true, data: []}))
+                        .setMimeType(ContentService.MimeType.JSON);
+                }
+                
+                var data = sheet.getRange(2, 1, lastRow - 1, 9).getValues();
+                var result = [];
+                
+                data.forEach(function(row) {
+                    result.push({
+                        timestamp: row[0],
+                        pkd: row[1],
+                        premis852: row[2],
+                        notis47: row[3],
+                        nilai47: row[4],
+                        premis281: row[5],
+                        penutupan: row[6],
+                        notis32b: row[7],
+                        nilai32b: row[8]
+                    });
+                });
+                
+                return ContentService
+                    .createTextOutput(JSON.stringify({success: true, data: result}))
+                    .setMimeType(ContentService.MimeType.JSON);
+                    
+            } catch (error) {
+                Logger.log('Error reading data: ' + error.toString());
+                return ContentService
+                    .createTextOutput(JSON.stringify({success: false, error: error.toString()}))
+                    .setMimeType(ContentService.MimeType.JSON);
+            }
+        }
+        
+        function resetAllData() {
+            try {
+                var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+                sheet.clear();
+                
+                // Re-add headers
+                sheet.getRange(1, 1, 1, 9).setValues([[
+                    'Timestamp', 'PKD/PTJ', 'Premis Diperiksa (AKTA 852)', 
+                    'Notis Seksyen 47', 'Nilai S47 (RM)', 'Premis Diperiksa (AKTA 281)', 
+                    'Penutupan Premis', 'Notis Seksyen 32B', 'Nilai S32B (RM)'
+                ]]);
+                
+                // Format headers
+                var headerRange = sheet.getRange(1, 1, 1, 9);
+                headerRange.setBackground('#4285f4');
+                headerRange.setFontColor('white');
+                headerRange.setFontWeight('bold');
+                
+                return ContentService.createTextOutput('success');
+                
+            } catch (error) {
+                Logger.log('Error resetting data: ' + error.toString());
+                return ContentService.createTextOutput('error: ' + error.toString());
+            }
+        }
+        */
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'994107c80226c7bd',t:'MTc2MTM4ODE0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
